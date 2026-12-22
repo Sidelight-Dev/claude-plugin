@@ -17,7 +17,7 @@ You need a [Sidelight Dashboard](https://dashboard.sidelight.dev) account with a
 
 Claude can only read unless you tick "Allow changes" when you connect. You also need to be a Workspace Admin, with the Discord permission that each change needs, such as Manage Messages to post in a channel. Claude is told to show you what will change, and to wait for your yes, before it does anything.
 
-Claude can post, schedule, edit and cancel messages, and manage giveaways, sticky messages, games, Starboard and Levels. It can also change bot settings, start, stop and restart bots, and manage tickets and ticket panels. It can't change messages that are already in Discord, read ticket conversations or moderate members.
+Claude can post and schedule messages with files, edit messages the bot has posted, cancel scheduled ones, and manage giveaways, sticky messages, games, Starboard and Levels. It can also change bot settings, start, stop and restart bots, and manage tickets and ticket panels. It can't delete messages that are already in Discord, read ticket conversations or moderate members.
 
 ## What Claude can see
 
