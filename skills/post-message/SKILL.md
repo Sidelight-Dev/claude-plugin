@@ -36,7 +36,11 @@ Use `edit_sent_message` for a message the bot posted. It changes the text of an 
 2. Read the current text with `list_posts` and its `message_id`, or ask the person to paste it. New text replaces all of the old text.
 3. Show the old and new text and get a clear yes. Members can see the change at once.
 
-Messages can't be deleted from here. Direct the person to Discord.
+## Delete a message already in Discord
+
+Use `delete_sent_message` for a message the bot posted. It removes the message and its files for everyone and can't be undone. It doesn't work on other people's messages, or ones with buttons such as giveaways.
+
+Find the message as above, show the person its text and channel, and get a clear yes. If they only want different wording, offer to edit it instead.
 
 ## Afterwards
 
