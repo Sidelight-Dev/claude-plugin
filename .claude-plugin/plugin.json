@@ -1,7 +1,7 @@
 {
   "name": "sidelight",
-  "version": "1.0.0",
-  "description": "For Sidelight customers: check your Discord bots, review their settings and summarise server activity. Read-only. Needs a Sidelight Dashboard account.",
+  "version": "1.1.0",
+  "description": "For Sidelight customers: check your Discord bots, review their settings, summarise server activity and post messages through them. Needs a Sidelight Dashboard account.",
   "author": { "name": "Sidelight", "email": "hello@sidelight.dev", "url": "https://sidelight.dev" },
   "homepage": "https://sidelight.dev",
   "privacyPolicyUrl": "https://sidelight.dev/privacy/",
