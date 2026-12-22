@@ -26,10 +26,11 @@ If the person lacks a role or a Discord permission, say which. Never make a chan
 | Game rounds and tournaments | `get_game` | `run_game_action` |
 | Prompts and riddles | `list_game_questions` | `save_game_prompt`, `save_riddle_question`, `delete_riddle_question` |
 | Starboard, Levels, Finish The Lyric and Drop The Track settings | `get_feature_settings` | `save_feature_settings`, `change_level_rule` |
+| Guess the Song by Emoji schedule | `get_feature_settings` | `save_emoji_song_settings` |
 | Members' XP | `list_member_levels` | `change_member_xp` |
 
 - Ending, cancelling or redrawing a giveaway and deleting a riddle can't be undone. Say so when you ask.
-- `edit_giveaway` and `save_feature_settings` replace every value, so send back the ones that stay the same.
+- `edit_giveaway`, `save_feature_settings` and `save_emoji_song_settings` replace every value, so send back the ones that stay the same.
 - When a member's name matches more than one person, ask which.
 
-For tickets, other bot settings and restarts, use the manage-bot skill. Moderation, people and access can only be changed in Sidelight Dashboard.
+For tickets, other bot settings and restarts, use the manage-bot skill. Moderation, people and access, and the emoji song library can only be changed in Sidelight Dashboard.
