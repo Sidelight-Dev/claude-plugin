@@ -10,7 +10,7 @@ If the posting tools aren't available, the person hasn't allowed changes. Tell t
 ## Post or schedule
 
 1. Settle the bot with `list_bots` and the channel with `list_channels`. If more than one could be meant, ask.
-2. Write the message, up to 2,000 characters. Use an embed only if the person wants a title, colour, image or fields.
+2. Write the message, up to 2,000 characters. For a longer post, split it into several messages and send them together in `texts`. Use an embed only if the person wants a title, colour, image or fields.
 3. For a scheduled post, settle the date, time and time zone. Work out the offset for that date, because clocks change.
 4. Show the exact message, files, bot, channel and time, and ask for a clear yes. A request to write a message is not permission to post it. If anything changes after the yes, ask again.
 5. If the message pings @everyone, @here or a role, say so and get a yes to the ping before setting `allow_mentions`.
@@ -26,11 +26,13 @@ An attached image can also be shown inside an embed. The `image_url` field expla
 
 Call `list_posts` with `view` set to `scheduled` to get its `post_id` and `revision`. Show what will change and get a yes. Then use `edit_scheduled_post`, `cancel_scheduled_post` or `send_scheduled_post_now`. If the revision is out of date, list the posts again and check the change is still right.
 
+If the post has several messages, give all of them in `texts`, including the ones that stay the same.
+
 Leave `files` out to keep the post's files. To change them, give the whole new list, with the filename alone for each file to keep.
 
 ## Change a message that is already in Discord
 
-Use `edit_sent_message` for a message the bot posted. It changes the text of an ordinary message, or the title and description of an embed. Files, and messages with buttons such as giveaways, can't be changed.
+Use `edit_sent_message` for a message the bot posted. It changes the text of an ordinary message, or the title and description of an embed. It can't change files or messages with buttons. For a giveaway, use `edit_giveaway`. For a ticket panel, follow the manage-bot skill.
 
 1. Ask for the message's Discord link, or find it with `list_posts` and `view` set to `sent`.
 2. Read the current text with `list_posts` and its `message_id`, or ask the person to paste it. New text replaces all of the old text.
@@ -38,7 +40,9 @@ Use `edit_sent_message` for a message the bot posted. It changes the text of an 
 
 ## Delete a message already in Discord
 
-Use `delete_sent_message` for a message the bot posted. It removes the message and its files for everyone and can't be undone. It doesn't work on other people's messages, or ones with buttons such as giveaways.
+Use `delete_sent_message` for a message the bot posted. It removes the message and its files for everyone and can't be undone. It doesn't work on other people's messages.
+
+It also deletes giveaway and ticket panel messages. Deleting a running giveaway's message cancels it with no winners, and needs a giveaway manager. Deleting a ticket panel's message unpublishes the panel, and needs a ticket admin. Say this when you ask for a yes. Other messages with buttons, such as games, can't be deleted.
 
 Find the message as above, show the person its text and channel, and get a clear yes. If they only want different wording, offer to edit it instead.
 

@@ -30,6 +30,7 @@ If the person lacks a role or a Discord permission, say which. Never make a chan
 | Guess the Song by Emoji songs | `list_emoji_songs` | `add_emoji_songs`, `edit_emoji_song`, `delete_emoji_song` |
 | Members' XP | `list_member_levels` | `change_member_xp` |
 
+- To delete a giveaway's message, use `delete_sent_message`. If the giveaway is running, this cancels it with no winners.
 - Ending, cancelling or redrawing a giveaway and deleting a riddle or an emoji song can't be undone. Say so when you ask.
 - `add_emoji_songs` skips titles that are already in the library. Say how many were added.
 - `edit_giveaway`, `save_feature_settings`, `save_emoji_song_settings` and `edit_emoji_song` replace every value, so send back the ones that stay the same.
