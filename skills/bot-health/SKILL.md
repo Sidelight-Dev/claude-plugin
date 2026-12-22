@@ -15,6 +15,8 @@ Report the health of all the person's bots, or only those named. Use the sidelig
 
 Start with the answer, such as "Both bots are working" or "1 of 3 bots needs attention". For each problem, give the bot, what is wrong and since when. Say when a cause is a guess. Don't list healthy bots one by one unless asked.
 
+If a bot is running but something isn't posting, `get_bot_report` shows missing Discord permissions and storage problems. It is only there if the person allowed changes.
+
 If a check fails, say which one. Never report a bot as healthy because its data could not be read.
 
 If a bot is down, direct the person to its page in Sidelight Dashboard, or to Sidelight support.

@@ -1,6 +1,6 @@
 ---
 name: post-message
-description: Post, schedule, edit or cancel messages in Discord through a Sidelight bot. Use for "post this in announcements", "schedule a message for Friday" or "what posts are scheduled".
+description: Post, schedule, edit or cancel messages in Discord through a Sidelight bot, with files if needed. Use for "post this in announcements", "attach this poster", "fix the typo in that post" or "what posts are scheduled".
 ---
 
 Use the sidelight connector and follow the sidelight-data skill.
@@ -12,19 +12,35 @@ If the posting tools aren't available, the person hasn't allowed changes. Tell t
 1. Settle the bot with `list_bots` and the channel with `list_channels`. If more than one could be meant, ask.
 2. Write the message, up to 2,000 characters. Use an embed only if the person wants a title, colour, image or fields.
 3. For a scheduled post, settle the date, time and time zone. Work out the offset for that date, because clocks change.
-4. Show the exact message, bot, channel and time, and ask for a clear yes. A request to write a message is not permission to post it. If anything changes after the yes, ask again.
+4. Show the exact message, files, bot, channel and time, and ask for a clear yes. A request to write a message is not permission to post it. If anything changes after the yes, ask again.
 5. If the message pings @everyone, @here or a role, say so and get a yes to the ping before setting `allow_mentions`.
 6. Call `send_message` or `schedule_message` once.
+
+## Attach files
+
+Call `get_upload_link`, give the person the link and wait until they say they have finished. Then call `check_upload` and name the files when you ask for the yes. Pass the `upload_id` in `files`. If the file is already at a public web address, pass its `url` instead.
+
+An attached image can also be shown inside an embed. The `image_url` field explains how. A post with files needs no text.
 
 ## Change a scheduled post
 
 Call `list_posts` with `view` set to `scheduled` to get its `post_id` and `revision`. Show what will change and get a yes. Then use `edit_scheduled_post`, `cancel_scheduled_post` or `send_scheduled_post_now`. If the revision is out of date, list the posts again and check the change is still right.
 
-Messages that are already in Discord can't be edited or deleted from here. Direct the person to Discord.
+Leave `files` out to keep the post's files. To change them, give the whole new list, with the filename alone for each file to keep.
+
+## Change a message that is already in Discord
+
+Use `edit_sent_message` for a message the bot posted. It changes the text of an ordinary message, or the title and description of an embed. Files, and messages with buttons such as giveaways, can't be changed.
+
+1. Ask for the message's Discord link, or find it with `list_posts` and `view` set to `sent`.
+2. Read the current text with `list_posts` and its `message_id`, or ask the person to paste it. New text replaces all of the old text.
+3. Show the old and new text and get a clear yes. Members can see the change at once.
+
+Messages can't be deleted from here. Direct the person to Discord.
 
 ## Afterwards
 
-Report what the connector says. If the status is pending or running, use `check_post_request` with the `kind` and `request_id`. Say a message was posted only when the status is `succeeded`.
+Report what the connector says. If the status is pending or running, use `check_post_request` with the `kind` and `request_id`. Say a message was posted or edited only when the status is `succeeded`.
 
 If the result is unclear, or a call fails, check with `check_post_request` or `list_posts`. Never send again to find out, because that can post twice. Set `repeat` only if the person wants the same message twice.
 
