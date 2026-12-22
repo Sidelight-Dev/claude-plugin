@@ -3,7 +3,7 @@ name: sidelight-data
 description: How to look things up with the sidelight connector. Use with any question answered from Sidelight bot data, or when another Sidelight skill needs data.
 ---
 
-The sidelight connector is read-only. Its tools are `list_bots`, `list_tables`, `get_bot_settings`, `read_rows` and `summarise_rows`.
+Look things up with `list_bots`, `list_tables`, `get_bot_settings`, `read_rows` and `summarise_rows`. These only read. To post, or change a scheduled post, follow the post-message skill.
 
 Each bot has its own source, named by `source` in `list_bots`. If two bots share a source name, use `profile_id` instead.
 

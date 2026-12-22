@@ -13,4 +13,4 @@ Group the answer by feature, saying what is on, what is off and where it posts. 
 
 When comparing bots, show only the differences.
 
-This is read-only. To change something, direct the person to the bot's page on https://dashboard.sidelight.dev.
+Settings can't be changed through the connector. To change one, direct the person to the bot's page on https://dashboard.sidelight.dev.
