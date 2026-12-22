@@ -13,4 +13,4 @@ Group the answer by feature, saying what is on, what is off and where it posts. 
 
 When comparing bots, show only the differences.
 
-To change Starboard, Levels, Finish The Lyric or Drop The Track settings, follow the manage-features skill. For any other setting, direct the person to the bot's page on https://dashboard.sidelight.dev.
+To change Starboard, Levels, Finish The Lyric or Drop The Track settings, follow the manage-features skill. For any other setting, direct the person to the bot's page in Sidelight Dashboard.

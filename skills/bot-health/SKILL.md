@@ -17,4 +17,4 @@ Start with the answer, such as "Both bots are working" or "1 of 3 bots needs att
 
 If a check fails, say which one. Never report a bot as healthy because its data could not be read.
 
-If a bot is down, direct the person to its page on https://dashboard.sidelight.dev, or to hello@sidelight.dev.
+If a bot is down, direct the person to its page in Sidelight Dashboard, or to Sidelight support.
