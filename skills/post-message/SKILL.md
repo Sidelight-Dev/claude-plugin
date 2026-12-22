@@ -5,7 +5,7 @@ description: Post, schedule, edit or cancel messages in Discord through a Sideli
 
 Use the sidelight connector and follow the sidelight-data skill.
 
-If the posting tools aren't available, the person hasn't allowed posting. Tell them to disconnect Sidelight in Claude's settings, connect it again and tick "Allow posting". Don't look for another way to post.
+If the posting tools aren't available, the person hasn't allowed changes. Tell them to disconnect Sidelight in Claude's settings, connect it again and tick "Allow changes". Don't look for another way to post.
 
 ## Post or schedule
 

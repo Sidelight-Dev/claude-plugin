@@ -1,6 +1,6 @@
 # Sidelight for Claude
 
-Sidelight runs custom Discord bots for fan communities. This plugin lets you ask Claude about the bots you can see in Sidelight Dashboard, and post messages through them.
+Sidelight runs custom Discord bots for fan communities. This plugin lets you ask Claude about the bots you can see in Sidelight Dashboard, post messages through them and manage their features.
 
 You need a [Sidelight Dashboard](https://dashboard.sidelight.dev) account with access to at least one bot. When Claude asks you to connect, sign in with the Discord account you use for the Dashboard.
 
@@ -10,12 +10,13 @@ You need a [Sidelight Dashboard](https://dashboard.sidelight.dev) account with a
 - "How is our bot set up? Flag anything that looks wrong."
 - "Summarise the tickets opened on our server in the last 7 days."
 - "Schedule this for Friday at 18:00 in our announcements channel."
+- "Start a giveaway for a signed vinyl that ends on Sunday."
 
-## Posting
+## Making changes
 
-Posting is off unless you tick "Allow posting" when you connect. You need to be a Workspace Admin, with Discord's Manage Messages permission in the channel. Claude is told to show you the message and channel, and to wait for your yes, before it posts.
+Claude can only read unless you tick "Allow changes" when you connect. You also need to be a Workspace Admin, with the Discord permission that each change needs, such as Manage Messages to post in a channel. Claude is told to show you what will change, and to wait for your yes, before it does anything.
 
-Claude can also edit or cancel posts that are still scheduled. It can't change bot settings, or messages that are already in Discord.
+Claude can post, schedule, edit and cancel messages, and manage giveaways, sticky messages, games, Starboard and Levels. It can't change messages that are already in Discord, moderate members, or change other bot settings.
 
 ## What Claude can see
 
