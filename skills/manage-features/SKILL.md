@@ -32,4 +32,4 @@ If the person lacks a role or a Discord permission, say which. Never make a chan
 - `edit_giveaway` and `save_feature_settings` replace every value, so send back the ones that stay the same.
 - When a member's name matches more than one person, ask which.
 
-Moderation, other bot settings, people and access can only be changed in Sidelight Dashboard.
+For tickets, other bot settings and restarts, use the manage-bot skill. Moderation, people and access can only be changed in Sidelight Dashboard.
