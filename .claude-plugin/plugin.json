@@ -1,0 +1,13 @@
+{
+  "name": "sidelight",
+  "version": "1.0.0",
+  "description": "For Sidelight customers: check your Discord bots, review their settings and summarise server activity. Read-only. Needs a Sidelight Dashboard account.",
+  "author": { "name": "Sidelight", "email": "hello@sidelight.dev", "url": "https://sidelight.dev" },
+  "homepage": "https://sidelight.dev",
+  "privacyPolicyUrl": "https://sidelight.dev/privacy/",
+  "termsOfServiceUrl": "https://sidelight.dev/terms/",
+  "supportUrl": "https://docs.sidelight.dev/claude/troubleshooting/",
+  "documentationUrl": "https://docs.sidelight.dev/claude/",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["discord", "bots", "community"]
+}

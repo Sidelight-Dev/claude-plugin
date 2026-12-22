@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sidelight": { "type": "http", "url": "https://mcp.sidelight.dev/mcp" }
+  }
+}
