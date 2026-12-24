@@ -1,6 +1,6 @@
 ---
 name: manage-features
-description: Run giveaways, sticky messages, games, Starboard and Levels on a Sidelight bot. Use for "start a giveaway", "pin these rules as a sticky", "start a round", "add a lyric prompt" or "give someone XP".
+description: Run giveaways, sticky messages, games, Starboard and Levels on a Sidelight bot. Use for "start a giveaway", "who entered the giveaway", "pin these rules as a sticky", "start a round", "add a lyric prompt", "give someone XP" or "recount the Starboard".
 ---
 
 Use the sidelight connector and follow the sidelight-data skill.
@@ -21,7 +21,7 @@ If the person lacks a role or a Discord permission, say which. Never make a chan
 
 | Task | Read | Change |
 | --- | --- | --- |
-| Giveaways | `list_giveaways` | `create_giveaway`, `edit_giveaway`, `finish_giveaway` |
+| Giveaways | `list_giveaways`, `list_giveaway_entrants` | `create_giveaway`, `edit_giveaway`, `finish_giveaway` |
 | Sticky messages | `list_sticky_messages` | `save_sticky_message`, `remove_sticky_message` |
 | Game rounds and tournaments | `get_game` | `run_game_action` |
 | Prompts and riddles | `list_game_questions` | `save_game_prompt`, `save_riddle_question`, `delete_riddle_question` |
@@ -29,11 +29,19 @@ If the person lacks a role or a Discord permission, say which. Never make a chan
 | Guess the Song by Emoji schedule | `get_feature_settings` | `save_emoji_song_settings` |
 | Guess the Song by Emoji songs | `list_emoji_songs` | `add_emoji_songs`, `edit_emoji_song`, `delete_emoji_song` |
 | Members' XP | `list_member_levels` | `change_member_xp` |
+| Level recalculation | `get_levels_status` | `recalculate_levels` |
+| Starboard posts | `list_starboard_posts` | `refresh_starboard` |
+| Roulette scores | `get_roulette_scores` | `change_roulette_score` |
+| Temporary roles waiting to be removed | `list_role_removals` | None |
+| Tour countdown | `get_tour_countdown` | `save_settings`, with the manage-bot skill |
 
 - To delete a giveaway's message, use `delete_sent_message`. If the giveaway is running, this cancels it with no winners.
 - Ending, cancelling or redrawing a giveaway and deleting a riddle or an emoji song can't be undone. Say so when you ask.
 - `add_emoji_songs` skips titles that are already in the library. Say how many were added.
 - `edit_giveaway`, `save_feature_settings`, `save_emoji_song_settings` and `edit_emoji_song` replace every value, so send back the ones that stay the same.
+- After a change to the level curve, `recalculate_levels` updates everyone at once. It gives missing reward roles, never removes roles and leaves XP alone. It can take several minutes on a large server.
+- `refresh_starboard` can remove copies from the Starboard channel, when a post no longer has enough stars or its original was deleted. Say so when you ask.
+- Roulette, the role removals and the tour countdown each exist on one bot only. If a tool says the bot doesn't have it, tell the person and stop.
 - When a member's name matches more than one person, ask which.
 
 For tickets, other bot settings and restarts, use the manage-bot skill. Moderation, and people and access, can only be changed in Sidelight Dashboard.

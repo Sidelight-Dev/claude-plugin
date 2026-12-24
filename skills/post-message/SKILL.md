@@ -1,6 +1,6 @@
 ---
 name: post-message
-description: Post, schedule, edit or cancel messages in Discord through a Sidelight bot, with files if needed. Use for "post this in announcements", "attach this poster", "fix the typo in that post" or "what posts are scheduled".
+description: Post, schedule, edit or cancel messages in Discord through a Sidelight bot, or send a member a direct message, with files if needed. Use for "post this in announcements", "attach this poster", "fix the typo in that post", "message the winner" or "what posts are scheduled".
 ---
 
 Use the sidelight connector and follow the sidelight-data skill.
@@ -21,6 +21,16 @@ If the posting tools aren't available, the person hasn't allowed changes. Tell t
 Call `get_upload_link`, give the person the link and wait until they say they have finished. Then call `check_upload` and name the files when you ask for the yes. Pass the `upload_id` in `files`. If the file is already at a public web address, pass its `url` instead.
 
 An attached image can also be shown inside an embed. The `image_url` field explains how. A post with files needs no text.
+
+## Send a member a direct message
+
+Use `send_direct_message` to write to one member of the server from the bot. It can't be edited or taken back.
+
+1. Find the member with `list_member_levels` or `list_giveaway_entrants`, or ask for their Discord ID. If a name matches more than one person, ask which.
+2. Show the member's name, the exact message and any files, and get a clear yes.
+3. Send it once. If the member doesn't accept direct messages, say so and don't try again.
+
+Write to one member at a time, about something that concerns them. Never use it to message a list of people. Sidelight keeps a record of who sent it and when, but not the text.
 
 ## Change a scheduled post
 
