@@ -1,8 +1,9 @@
 {
   "name": "sidelight",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "For Sidelight customers: check your Discord bots, review their settings, summarise server activity, post messages, run giveaways and games, handle tickets, and change bot settings. Needs a Sidelight Dashboard account.",
   "author": { "name": "Sidelight", "email": "hello@sidelight.dev", "url": "https://sidelight.dev" },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://sidelight.dev",
   "privacyPolicyUrl": "https://sidelight.dev/privacy/",
   "termsOfServiceUrl": "https://sidelight.dev/terms/",
