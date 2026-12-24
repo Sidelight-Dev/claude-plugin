@@ -16,7 +16,7 @@ Settle the bot with `list_bots` first. Before every change, show the person exac
 3. After a yes, call `save_settings` with the same changes and the `revision` and `checksum` from the preview. If the settings changed in between, preview again.
 4. Say that the changes take effect when the bot restarts, and ask separately whether to restart it now.
 
-Starboard, Levels, Finish The Lyric, Drop The Track and Guess the Song by Emoji have their own settings. Use the manage-features skill for those.
+Starboard, Levels, Finish The Lyric, Drop The Track and Guess the Song by Emoji have their own settings. Use the manage-features skill for those, and to schedule a welcome message for a later date.
 
 ## Images
 
