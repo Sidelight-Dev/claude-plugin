@@ -5,7 +5,7 @@ description: Run giveaways, sticky messages, games, Starboard and Levels on a Si
 
 Use the sidelight connector and follow the sidelight-data skill.
 
-If these tools aren't available, the person hasn't allowed changes, or connected before they existed. Tell them to disconnect Sidelight in Claude's settings, connect it again and tick "Allow changes". Don't look for another way.
+If these tools aren't available, the person hasn't allowed changes, or connected before they existed. Tell them to disconnect Sidelight in Claude's settings, connect it again and choose "View and make changes". Don't look for another way.
 
 ## Every change
 
