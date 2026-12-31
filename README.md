@@ -22,7 +22,7 @@ Claude can post and schedule messages with files, edit or delete messages the bo
 ## What Claude can see
 
 - You see only the bots you've been given access to, and only the data from each bot's own Discord server.
-- Workspace Admins can also see member names and messages. Moderation records and the bot's audit log also need the matching Discord permission, such as Ban Members or View Audit Log. Viewers can't see any of these.
+- Workspace Admins can also see member names and messages. Moderation records and the bot's audit log also need the matching Discord permission, such as Ban Members or View Audit Log. Viewers can't see any of these, but they can read the posts a bot has sent.
 - To check those permissions, Sidelight asks Discord for your server list when you connect.
 - Access is checked on every request. If your Dashboard access is removed, the plugin stops working for you.
 - The data Claude reads to answer you is sent to Anthropic, which runs Claude.
